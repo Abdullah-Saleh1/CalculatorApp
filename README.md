@@ -26,7 +26,8 @@ A sleek, modern, and responsive Desktop Calculator application built using **C#*
 
 ## 📸 Preview
 
-*Add a screenshot or a GIF of your awesome calculator here!*
+<img width="1362" height="853" alt="image" src="https://github.com/user-attachments/assets/65f1edbf-bcd8-420d-8f3d-f7b02642d376" />
+
 
 ---
 
